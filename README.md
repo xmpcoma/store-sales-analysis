@@ -33,4 +33,6 @@
 - 📊 [Интерактивная версия (nbviewer)](https://nbviewer.org/github/xmpcoma/store-sales-analysis/blob/main/store_sales_analysis.ipynb)
 - 🔗 [Мой профиль GitHub](https://github.com/xmpcoma)
 
-> 👤 Автор: [Краличенко Максим] | Junior Data Analyst  
+> 👤 Автор: [Краличенко Максим] | Junior Data Analyst
+> G-mail - scarymarymusic13@gmail.com
+> TG - @xmpc0ma
