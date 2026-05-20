@@ -34,5 +34,6 @@
 - 🔗 [Мой профиль GitHub](https://github.com/xmpcoma)
 
 > 👤 Автор: [Краличенко Максим] | Junior Data Analyst
-> G-mail - scarymarymusic13@gmail.com
-> TG - @xmpc0ma
+## Контакты
+- G-mail - scarymarymusic13@gmail.com
+- TG - @xmpc0ma
